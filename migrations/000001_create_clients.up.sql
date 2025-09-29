@@ -1,0 +1,7 @@
+CREATE TABLE clients (
+  id SERIAL PRIMARY KEY,
+  name VARCHAR(255) NOT NULL UNIQUE,
+  api_key VARCHAR(255) NOT NULL UNIQUE,
+  callback_url VARCHAR(500) NOT NULL,
+  created_at TIMESTAMP DEFAULT NOW()
+);
